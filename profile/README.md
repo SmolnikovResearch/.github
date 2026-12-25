@@ -6,6 +6,7 @@
 - Открытые модели и датасеты: **[huggingface.co/smolnikov](https://huggingface.co/smolnikov)**
 - Облачный ассистент Амели: **[ameliai.ru](https://ameliai.ru)**
 - Индекс открытых закупок: **[tenderindex.ru](https://tenderindex.ru)**
+- Бесплатный хостинг статических сайтов ВайбХостинг: **[hostingvibe.ru](https://hostingvibe.ru)**
 
 ---
 
